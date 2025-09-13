@@ -1,0 +1,26 @@
+body{
+    background: linear-gradient(135deg, rgb(197, 123, 160),rgb(161, 120, 161));
+     font-family: sans-serif;
+}
+.custom-card{
+    max-width: 320px;
+    background-color: #fff;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+   
+}
+.custom-card:hover{
+    transform: scale(1.05);
+
+}
+.custom-card h3{
+    color: #333;
+}
+
+.custom-card p{
+    color: #555;
+}
+.btn{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
